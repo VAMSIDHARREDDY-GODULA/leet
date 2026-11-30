@@ -170,6 +170,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2303-calculate-amount-paid-in-taxes](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2303-calculate-amount-paid-in-taxes) |
 | [2347-best-poker-hand](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2347-best-poker-hand) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2418-sort-the-people](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2418-sort-the-people) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -218,6 +219,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2347-best-poker-hand](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2347-best-poker-hand) |
 | [2351-first-letter-to-appear-twice](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2351-first-letter-to-appear-twice) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2418-sort-the-people](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2418-sort-the-people) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3718-smallest-missing-multiple-of-k) |
 ## String
@@ -273,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2315-count-asterisks](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2315-count-asterisks) |
 | [2325-decode-the-message](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2325-decode-the-message) |
 | [2351-first-letter-to-appear-twice](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2351-first-letter-to-appear-twice) |
+| [2418-sort-the-people](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2418-sort-the-people) |
 | [2810-faulty-keyboard](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2810-faulty-keyboard) |
 | [3498-reverse-degree-of-a-string](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3498-reverse-degree-of-a-string) |
 ## Counting
@@ -328,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2154-keep-multiplying-found-values-by-two](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2154-keep-multiplying-found-values-by-two) |
 | [2248-intersection-of-multiple-arrays](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2248-intersection-of-multiple-arrays) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2418-sort-the-people](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2418-sort-the-people) |
 ## Backtracking
 |  |
 | ------- |
