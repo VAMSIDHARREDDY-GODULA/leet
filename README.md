@@ -187,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2549-count-distinct-numbers-on-board](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2549-count-distinct-numbers-on-board) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2614-prime-in-diagonal](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2614-prime-in-diagonal) |
+| [2706-buy-two-chocolates](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2706-buy-two-chocolates) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2778-sum-of-squares-of-special-elements) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -357,6 +358,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2418-sort-the-people](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2418-sort-the-people) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [2706-buy-two-chocolates](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2706-buy-two-chocolates) |
 ## Backtracking
 |  |
 | ------- |
@@ -398,6 +400,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1903-largest-odd-number-in-string](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/1903-largest-odd-number-in-string) |
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
+| [2706-buy-two-chocolates](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2706-buy-two-chocolates) |
 ## Pigeonhole Principle
 |  |
 | ------- |
