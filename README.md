@@ -191,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2706-buy-two-chocolates](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2706-buy-two-chocolates) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2798-number-of-employees-who-met-the-target](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2798-number-of-employees-who-met-the-target) |
+| [2848-points-that-intersect-with-cars](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2848-points-that-intersect-with-cars) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -207,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0724-find-pivot-index](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/0724-find-pivot-index) |
 | [1480-running-sum-of-1d-array](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
+| [2848-points-that-intersect-with-cars](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2848-points-that-intersect-with-cars) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -241,6 +243,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2418-sort-the-people](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2418-sort-the-people) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2549-count-distinct-numbers-on-board](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2549-count-distinct-numbers-on-board) |
+| [2848-points-that-intersect-with-cars](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2848-points-that-intersect-with-cars) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3718-smallest-missing-multiple-of-k) |
 ## String
