@@ -194,6 +194,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2798-number-of-employees-who-met-the-target](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2798-number-of-employees-who-met-the-target) |
 | [2848-points-that-intersect-with-cars](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2848-points-that-intersect-with-cars) |
 | [2942-find-words-containing-character](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2942-find-words-containing-character) |
+| [2951-find-the-peaks](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2951-find-the-peaks) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -386,6 +387,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2309-greatest-english-letter-in-upper-and-lower-case](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2309-greatest-english-letter-in-upper-and-lower-case) |
 | [2437-number-of-valid-clock-times](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2437-number-of-valid-clock-times) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2778-sum-of-squares-of-special-elements) |
+| [2951-find-the-peaks](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2951-find-the-peaks) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3880-minimum-absolute-difference-between-two-values) |
 | [4024-nearest-available-drone](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/4024-nearest-available-drone) |
 ## Graph Theory
