@@ -311,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [2810-faulty-keyboard](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2810-faulty-keyboard) |
 | [2942-find-words-containing-character](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2942-find-words-containing-character) |
+| [3019-number-of-changing-keys](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3019-number-of-changing-keys) |
 | [3498-reverse-degree-of-a-string](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3498-reverse-degree-of-a-string) |
 ## Counting
 |  |
