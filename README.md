@@ -195,6 +195,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2848-points-that-intersect-with-cars](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2848-points-that-intersect-with-cars) |
 | [2942-find-words-containing-character](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2942-find-words-containing-character) |
 | [2951-find-the-peaks](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2951-find-the-peaks) |
+| [3000-maximum-area-of-longest-diagonal-rectangle](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3000-maximum-area-of-longest-diagonal-rectangle) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3718-smallest-missing-multiple-of-k) |
