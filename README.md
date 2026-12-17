@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2651-calculate-delayed-arrival-time](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2651-calculate-delayed-arrival-time) |
 | [2806-account-balance-after-rounded-purchase](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2806-account-balance-after-rounded-purchase) |
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2894-divisible-and-non-divisible-sums-difference) |
+| [3024-type-of-triangle](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3024-type-of-triangle) |
 | [3360-stone-removal-game](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -196,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2942-find-words-containing-character](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2942-find-words-containing-character) |
 | [2951-find-the-peaks](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2951-find-the-peaks) |
 | [3000-maximum-area-of-longest-diagonal-rectangle](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3000-maximum-area-of-longest-diagonal-rectangle) |
+| [3024-type-of-triangle](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3024-type-of-triangle) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -371,6 +373,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2418-sort-the-people](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2418-sort-the-people) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2706-buy-two-chocolates](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2706-buy-two-chocolates) |
+| [3024-type-of-triangle](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3024-type-of-triangle) |
 ## Backtracking
 |  |
 | ------- |
@@ -555,4 +558,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0023-merge-k-sorted-lists](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/0023-merge-k-sorted-lists) |
+## Polygons
+|  |
+| ------- |
+| [3024-type-of-triangle](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3024-type-of-triangle) |
 <!---LeetCode Topics End-->
