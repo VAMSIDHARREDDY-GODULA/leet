@@ -331,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3083-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3083-existence-of-a-substring-in-a-string-and-its-reverse) |
 | [3110-score-of-a-string](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3110-score-of-a-string) |
 | [3136-valid-word](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3136-valid-word) |
+| [3210-find-the-encrypted-string](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3210-find-the-encrypted-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3498-reverse-degree-of-a-string) |
 ## Counting
 |  |
