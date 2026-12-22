@@ -95,6 +95,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2894-divisible-and-non-divisible-sums-difference](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2894-divisible-and-non-divisible-sums-difference) |
 | [3024-type-of-triangle](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3024-type-of-triangle) |
 | [3099-harshad-number](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3099-harshad-number) |
+| [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3360-stone-removal-game](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -206,6 +207,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3038-maximum-number-of-operations-with-the-same-score-i](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3038-maximum-number-of-operations-with-the-same-score-i) |
 | [3131-find-the-integer-added-to-array-i](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3131-find-the-integer-added-to-array-i) |
 | [3142-check-if-grid-satisfies-conditions](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3142-check-if-grid-satisfies-conditions) |
+| [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3718-smallest-missing-multiple-of-k) |
