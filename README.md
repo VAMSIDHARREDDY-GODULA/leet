@@ -208,6 +208,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3131-find-the-integer-added-to-array-i](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3131-find-the-integer-added-to-array-i) |
 | [3142-check-if-grid-satisfies-conditions](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3142-check-if-grid-satisfies-conditions) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
+| [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3718-smallest-missing-multiple-of-k) |
@@ -373,6 +374,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/1455-check-if-a-word-occurs-as-a-prefix-of-any-word-in-a-sentence) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
+| [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 ## Sorting
 |  |
 | ------- |
@@ -391,6 +393,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2441-largest-positive-integer-that-exists-with-its-negative](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2441-largest-positive-integer-that-exists-with-its-negative) |
 | [2706-buy-two-chocolates](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2706-buy-two-chocolates) |
 | [3024-type-of-triangle](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3024-type-of-triangle) |
+| [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 ## Backtracking
 |  |
 | ------- |
