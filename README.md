@@ -332,6 +332,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3110-score-of-a-string](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3110-score-of-a-string) |
 | [3136-valid-word](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3136-valid-word) |
 | [3210-find-the-encrypted-string](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3210-find-the-encrypted-string) |
+| [3216-lexicographically-smallest-string-after-a-swap](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3216-lexicographically-smallest-string-after-a-swap) |
 | [3498-reverse-degree-of-a-string](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3498-reverse-degree-of-a-string) |
 ## Counting
 |  |
@@ -439,6 +440,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2224-minimum-number-of-operations-to-convert-time](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2224-minimum-number-of-operations-to-convert-time) |
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2706-buy-two-chocolates](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2706-buy-two-chocolates) |
+| [3216-lexicographically-smallest-string-after-a-swap](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3216-lexicographically-smallest-string-after-a-swap) |
 ## Pigeonhole Principle
 |  |
 | ------- |
