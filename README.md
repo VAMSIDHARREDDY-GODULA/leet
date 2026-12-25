@@ -99,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3099-harshad-number](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3099-harshad-number) |
 | [3190-find-minimum-operations-to-make-all-elements-divisible-by-three](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3190-find-minimum-operations-to-make-all-elements-divisible-by-three) |
 | [3222-find-the-winning-player-in-coin-game](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3222-find-the-winning-player-in-coin-game) |
+| [3280-convert-date-to-binary](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3280-convert-date-to-binary) |
 | [3360-stone-removal-game](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3360-stone-removal-game) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3622-check-divisibility-by-digit-sum-and-product](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3622-check-divisibility-by-digit-sum-and-product) |
@@ -340,6 +341,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3210-find-the-encrypted-string](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3210-find-the-encrypted-string) |
 | [3216-lexicographically-smallest-string-after-a-swap](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3216-lexicographically-smallest-string-after-a-swap) |
 | [3248-snake-in-matrix](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3248-snake-in-matrix) |
+| [3280-convert-date-to-binary](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3280-convert-date-to-binary) |
 | [3498-reverse-degree-of-a-string](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3498-reverse-degree-of-a-string) |
 ## Counting
 |  |
