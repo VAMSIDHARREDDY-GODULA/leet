@@ -226,6 +226,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3248-snake-in-matrix](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3248-snake-in-matrix) |
 | [3417-zigzag-grid-traversal-with-skip](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3417-zigzag-grid-traversal-with-skip) |
 | [3432-count-partitions-with-even-sum-difference](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3432-count-partitions-with-even-sum-difference) |
+| [3467-transform-array-by-parity](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3467-transform-array-by-parity) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3718-smallest-missing-multiple-of-k) |
 | [3880-minimum-absolute-difference-between-two-values](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3880-minimum-absolute-difference-between-two-values) |
@@ -367,6 +368,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2347-best-poker-hand](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2347-best-poker-hand) |
 | [2351-first-letter-to-appear-twice](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2351-first-letter-to-appear-twice) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
+| [3467-transform-array-by-parity](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3467-transform-array-by-parity) |
 ## Binary Search
 |  |
 | ------- |
@@ -417,6 +419,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2706-buy-two-chocolates](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2706-buy-two-chocolates) |
 | [3024-type-of-triangle](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3024-type-of-triangle) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
+| [3467-transform-array-by-parity](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3467-transform-array-by-parity) |
 ## Backtracking
 |  |
 | ------- |
