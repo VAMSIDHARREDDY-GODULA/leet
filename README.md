@@ -352,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3216-lexicographically-smallest-string-after-a-swap](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3216-lexicographically-smallest-string-after-a-swap) |
 | [3248-snake-in-matrix](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3248-snake-in-matrix) |
 | [3280-convert-date-to-binary](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3280-convert-date-to-binary) |
+| [3456-find-special-substring-of-length-k](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3456-find-special-substring-of-length-k) |
 | [3498-reverse-degree-of-a-string](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3498-reverse-degree-of-a-string) |
 | [3894-traffic-signal-color](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3894-traffic-signal-color) |
 ## Counting
