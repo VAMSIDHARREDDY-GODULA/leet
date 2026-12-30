@@ -1,7 +1,8 @@
-class Solution(object):
-    def kthDistinct(self, arr, k):
-        for i in arr:
-            if arr.count(i)==1:
+class Solution:
+    def kthDistinct(self, arr: list[str], k: int) -> str:
+        c = Counter(arr)
+        for i in c:
+            if c[i]==1:
+                if k==1: return i
                 k -= 1
-                if not k: return i
         return ''
