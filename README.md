@@ -287,6 +287,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2848-points-that-intersect-with-cars](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2848-points-that-intersect-with-cars) |
 | [3083-existence-of-a-substring-in-a-string-and-its-reverse](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3083-existence-of-a-substring-in-a-string-and-its-reverse) |
 | [3217-delete-nodes-from-linked-list-present-in-array](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3217-delete-nodes-from-linked-list-present-in-array) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3718-smallest-missing-multiple-of-k](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3718-smallest-missing-multiple-of-k) |
 ## String
 |  |
@@ -360,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3280-convert-date-to-binary](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3280-convert-date-to-binary) |
 | [3456-find-special-substring-of-length-k](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3456-find-special-substring-of-length-k) |
 | [3498-reverse-degree-of-a-string](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3498-reverse-degree-of-a-string) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 | [3894-traffic-signal-color](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3894-traffic-signal-color) |
 ## Counting
 |  |
@@ -374,6 +376,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2351-first-letter-to-appear-twice](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2351-first-letter-to-appear-twice) |
 | [2586-count-the-number-of-vowel-strings-in-range](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2586-count-the-number-of-vowel-strings-in-range) |
 | [3467-transform-array-by-parity](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3467-transform-array-by-parity) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Binary Search
 |  |
 | ------- |
@@ -425,6 +428,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3024-type-of-triangle](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3024-type-of-triangle) |
 | [3194-minimum-average-of-smallest-and-largest-elements](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3194-minimum-average-of-smallest-and-largest-elements) |
 | [3467-transform-array-by-parity](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3467-transform-array-by-parity) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Backtracking
 |  |
 | ------- |
@@ -473,6 +477,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2357-make-array-zero-by-subtracting-equal-amounts](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2357-make-array-zero-by-subtracting-equal-amounts) |
 | [2706-buy-two-chocolates](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/2706-buy-two-chocolates) |
 | [3216-lexicographically-smallest-string-after-a-swap](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3216-lexicographically-smallest-string-after-a-swap) |
+| [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/VAMSIDHARREDDY-GODULA/leet/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Pigeonhole Principle
 |  |
 | ------- |
